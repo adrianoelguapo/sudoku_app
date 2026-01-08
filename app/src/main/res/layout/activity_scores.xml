@@ -1,0 +1,69 @@
+<?xml version = "1.0" encoding = "utf-8"?>
+<LinearLayout xmlns:android = "http://schemas.android.com/apk/res/android"
+    xmlns:app = "http://schemas.android.com/apk/res-auto"
+    android:layout_width = "match_parent"
+    android:layout_height = "match_parent"
+    android:background = "@drawable/gradient_background"
+    android:orientation = "vertical"
+    android:fitsSystemWindows = "true"
+    android:paddingTop = "8dp">
+
+    <View
+        android:layout_width = "60dp"
+        android:layout_height = "4dp"
+        android:background = "@drawable/button_primary_glass"
+        android:layout_gravity = "center"
+        android:layout_marginTop = "12dp"
+        android:layout_marginBottom = "16dp"/>
+
+    <TextView
+        android:layout_width = "match_parent"
+        android:layout_height = "wrap_content"
+        android:text = "Puntuaciones"
+        android:textColor = "@color/text_primary"
+        android:textSize = "32sp"
+        android:textStyle = "bold"
+        android:fontFamily = "@font/lexend"
+        android:letterSpacing = "0.05"
+        android:gravity = "center"
+        android:shadowColor = "#665B89FF"
+        android:shadowDx = "0"
+        android:shadowDy = "3"
+        android:shadowRadius = "6"
+        android:padding = "20dp"/>
+
+    <com.google.android.material.tabs.TabLayout
+        android:id = "@+id/tab_layout"
+        android:layout_width = "match_parent"
+        android:layout_height = "wrap_content"
+        android:background = "@color/dark_bg_secondary"
+        app:tabBackground = "@color/dark_bg_secondary"
+        app:tabTextColor = "@color/text_secondary"
+        app:tabSelectedTextColor = "@color/blue_accent_light"
+        app:tabIndicatorColor = "@color/blue_accent_primary"
+        app:tabIndicatorHeight = "3dp"
+        app:tabMode = "fixed"
+        app:tabGravity = "fill"/>
+
+    <androidx.viewpager.widget.ViewPager
+        android:id = "@+id/view_pager"
+        android:layout_width = "match_parent"
+        android:layout_height = "0dp"
+        android:layout_weight = "1"/>
+
+    <Button
+        android:id = "@+id/btn_back"
+        android:layout_width = "wrap_content"
+        android:layout_height = "wrap_content"
+        android:text = "Volver al Menú"
+        android:textSize = "16sp"
+        android:layout_gravity = "center"
+        android:layout_margin = "16dp"
+        android:background = "@drawable/button_secondary"
+        android:textColor = "@color/text_secondary"
+        android:fontFamily = "@font/lexend"
+        android:textAllCaps = "false"
+        android:paddingHorizontal = "24dp"
+        android:paddingVertical = "12dp"/>
+
+</LinearLayout>

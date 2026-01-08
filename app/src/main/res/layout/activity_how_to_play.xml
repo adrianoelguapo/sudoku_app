@@ -1,0 +1,176 @@
+<?xml version = "1.0" encoding = "utf-8"?>
+<ScrollView xmlns:android = "http://schemas.android.com/apk/res/android"
+    android:layout_width = "match_parent"
+    android:layout_height = "match_parent"
+    android:background = "@drawable/gradient_background"
+    android:fitsSystemWindows = "true"
+    android:fillViewport = "true">
+
+    <LinearLayout
+        android:layout_width = "match_parent"
+        android:layout_height = "wrap_content"
+        android:orientation = "vertical"
+        android:padding = "20dp">
+
+        <View
+            android:layout_width = "50dp"
+            android:layout_height = "4dp"
+            android:background = "@drawable/button_primary_glass"
+            android:layout_gravity = "center"
+            android:layout_marginTop = "8dp"
+            android:layout_marginBottom = "24dp"/>
+
+        <TextView
+            android:layout_width = "match_parent"
+            android:layout_height = "wrap_content"
+            android:text = "Cómo Jugar"
+            android:textColor = "@color/text_primary"
+            android:textSize = "36sp"
+            android:textStyle = "bold"
+            android:fontFamily = "@font/lexend"
+            android:gravity = "center"
+            android:letterSpacing = "0.05"
+            android:shadowColor = "#665B89FF"
+            android:shadowDx = "0"
+            android:shadowDy = "3"
+            android:shadowRadius = "6"
+            android:layout_marginBottom = "32dp"/>
+
+        <LinearLayout
+            android:layout_width = "match_parent"
+            android:layout_height = "wrap_content"
+            android:orientation = "vertical"
+            android:background = "@drawable/card_background"
+            android:padding = "20dp"
+            android:layout_marginBottom = "16dp">
+
+            <TextView
+                android:layout_width = "wrap_content"
+                android:layout_height = "wrap_content"
+                android:text = "OBJETIVO"
+                android:textColor = "@color/blue_accent_light"
+                android:textSize = "14sp"
+                android:textStyle = "bold"
+                android:fontFamily = "@font/lexend"
+                android:letterSpacing = "0.2"
+                android:layout_marginBottom = "12dp"/>
+
+            <TextView
+                android:layout_width = "match_parent"
+                android:layout_height = "wrap_content"
+                android:text = "Completa el tablero de 9x9 con números del 1 al 9, asegurándote de que cada número aparezca exactamente una vez en cada fila, columna y subcuadrícula de 3x3."
+                android:textColor = "@color/text_secondary"
+                android:textSize = "16sp"
+                android:lineSpacingExtra = "6dp"
+                android:fontFamily = "@font/lexend"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width = "match_parent"
+            android:layout_height = "wrap_content"
+            android:orientation = "vertical"
+            android:background = "@drawable/card_background"
+            android:padding = "20dp"
+            android:layout_marginBottom = "16dp">
+
+            <TextView
+                android:layout_width = "wrap_content"
+                android:layout_height = "wrap_content"
+                android:text = "REGLAS BÁSICAS"
+                android:textColor = "@color/blue_accent_light"
+                android:textSize = "14sp"
+                android:textStyle = "bold"
+                android:fontFamily = "@font/lexend"
+                android:letterSpacing = "0.2"
+                android:layout_marginBottom = "12dp"/>
+
+            <TextView
+                android:layout_width = "match_parent"
+                android:layout_height = "wrap_content"
+                android:text = "• Ningún número puede repetirse en la misma fila\n\n• Ningún número puede repetirse en la misma columna\n\n• Ningún número puede repetirse en el mismo bloque 3x3"
+                android:textColor = "@color/text_secondary"
+                android:textSize = "16sp"
+                android:lineSpacingExtra = "6dp"
+                android:fontFamily = "@font/lexend"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width = "match_parent"
+            android:layout_height = "wrap_content"
+            android:orientation = "vertical"
+            android:background = "@drawable/card_background"
+            android:padding = "20dp"
+            android:layout_marginBottom = "16dp">
+
+            <TextView
+                android:layout_width = "wrap_content"
+                android:layout_height = "wrap_content"
+                android:text = "INSTRUCCIONES"
+                android:textColor = "@color/blue_accent_light"
+                android:textSize = "14sp"
+                android:textStyle = "bold"
+                android:fontFamily = "@font/lexend"
+                android:letterSpacing = "0.2"
+                android:layout_marginBottom = "12dp"/>
+
+            <TextView
+                android:layout_width = "match_parent"
+                android:layout_height = "wrap_content"
+                android:text = "1. Toca una celda vacía para seleccionarla\n\n2. Usa los botones numéricos para ingresar un número\n\n3. El botón 'Borrar' elimina el número de la celda seleccionada\n\n4. Usa 'Comprobar' para verificar si has completado correctamente"
+                android:textColor = "@color/text_secondary"
+                android:textSize = "16sp"
+                android:lineSpacingExtra = "6dp"
+                android:fontFamily = "@font/lexend"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width = "match_parent"
+            android:layout_height = "wrap_content"
+            android:orientation = "vertical"
+            android:background = "@drawable/card_background"
+            android:padding = "20dp"
+            android:layout_marginBottom = "32dp">
+
+            <TextView
+                android:layout_width = "wrap_content"
+                android:layout_height = "wrap_content"
+                android:text = "NIVELES DE DIFICULTAD"
+                android:textColor = "@color/blue_accent_light"
+                android:textSize = "14sp"
+                android:textStyle = "bold"
+                android:fontFamily = "@font/lexend"
+                android:letterSpacing = "0.2"
+                android:layout_marginBottom = "12dp"/>
+
+            <TextView
+                android:layout_width = "match_parent"
+                android:layout_height = "wrap_content"
+                android:text = "Easy: 10 pistas disponibles, errores marcados en tiempo real\n\nMedium: Sin pistas, errores marcados en tiempo real\n\nHard: Sin pistas, sin marcación de errores (modo experto)"
+                android:textColor = "@color/text_secondary"
+                android:textSize = "16sp"
+                android:lineSpacingExtra = "6dp"
+                android:fontFamily = "@font/lexend"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id = "@+id/btn_back"
+            android:layout_width = "wrap_content"
+            android:layout_height = "60dp"
+            android:text = "Volver"
+            android:textSize = "18sp"
+            android:layout_gravity = "center"
+            android:background = "@drawable/button_primary_glass"
+            android:textColor = "@color/text_primary"
+            android:fontFamily = "@font/lexend"
+            android:textAllCaps = "false"
+            android:paddingHorizontal = "36dp"
+            android:elevation = "8dp"
+            android:layout_marginBottom = "20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

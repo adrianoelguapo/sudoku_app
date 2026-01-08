@@ -1,0 +1,47 @@
+<?xml version = "1.0" encoding = "utf-8"?>
+<resources>
+    
+    <color name = "dark_bg_primary">#1A1F3A</color>
+    <color name = "dark_bg_secondary">#252B4A</color>
+    <color name = "dark_bg_tertiary">#2A304F</color>
+    <color name = "dark_card_bg">#1E2442</color>
+    
+    <color name = "blue_accent_primary">#5B89FF</color>
+    <color name = "blue_accent_secondary">#4A7BFF</color>
+    <color name = "blue_accent_light">#6B99FF</color>
+    <color name = "blue_accent_dark">#3A6BEF</color>
+    
+    <color name = "purple_accent">#7B61FF</color>
+    <color name = "purple_accent_light">#8B71FF</color>
+    
+    <color name = "text_primary">#FFFFFF</color>
+    <color name = "text_secondary">#B8C5E0</color>
+    <color name = "text_tertiary">#8892B0</color>
+    <color name = "text_disabled">#5A6082</color>
+    
+    <color name = "error_color">#FF6B9D</color>
+    <color name = "success_color">#4ADE80</color>
+    <color name = "warning_color">#FFB74D</color>
+    
+    <color name = "zen_primary">#5B89FF</color>
+    <color name = "zen_secondary">#7B61FF</color>
+    <color name = "zen_accent">#4A7BFF</color>
+    <color name = "zen_background">#1A1F3A</color>
+    <color name = "zen_text">#FFFFFF</color>
+    <color name = "zen_light">#252B4A</color>
+    <color name = "zen_error">#FF6B9D</color>
+    <color name = "zen_cell_bg">#1E2442</color>
+    <color name = "zen_disabled">#5A6082</color>
+    
+    <color name = "purple_200">#FFBB86FC</color>
+    <color name = "purple_500">#FF6200EE</color>
+    <color name = "purple_700">#FF3700B3</color>
+    <color name = "teal_200">#FF03DAC5</color>
+    <color name = "teal_700">#FF018786</color>
+    <color name = "black">#FF000000</color>
+    <color name = "white">#FFFFFFFF</color>
+    
+    <color name = "overlay_dark">#AA1A1F3A</color>
+    <color name = "overlay_light">#33FFFFFF</color>
+    
+</resources>
